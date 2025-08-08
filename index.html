@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowSync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="flex-container">
+            <div class="left-nav" id="mynav">
+                <img src="images/logo.png" alt="logo-pic">
+                <h1>GrowSync</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <section class="flex-container top-section">
+            <div class="text-col">
+                <h2>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni.</p>
+                <button class="btn" id="started-btn" onmouseover="over(this)" onmouseout="out(this)">Get
+                    Started <img class="arrow-icon" src="images/white-arrow.png" alt="arow-icon"> </button>
+            </div>
+            <div class="img-col">
+                <img src="images/hero-img.png" alt="hero-pic">
+            </div>
+        </section>
+        <section class="flex-container middle-section ">
+            <div class="text-col special-card">
+                <h2 class="content">Who we are </h2>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam quasi repudiandae,
+                    repellat
+                    voluptatum vitae veniam necessitatibus sapiente facere ex qui quas laboriosam, at iure
+                    exercitationem! Temporibus sunt minima officiis quasi at asperiores amet magni eos quos incidunt,
+                    assumenda veniam nam unde est commodi deleniti? Consequatur, facere aliquid. Voluptate, repellat.
+                    Accusamus, quibusdam? Impedit voluptas aspernatur atque nemo dolores sequi repudiandae quia, fuga
+                    distinctio consequuntur consequatur architecto possimus et omnis pariatur reiciendis eos blanditiis
+                    quidem! Debitis accusantium voluptatem minima delectus nihil nulla modi molestiae animi. Hic,
+                    repellat unde! Pariatur iure aperiam obcaecati autem beatae optio? Consequuntur, nisi beatae
+                    laudantium pariatur possimus dolor.</p>
+                <button class="content btn" id="change-btn" onclick="changeContent()">Make A Change</button>
+            </div>
+            <div class=" img-col ">
+                <img class="content" src="images/about.jpg" alt="about-pic">
+            </div>
+        </section>
+        <section class="bottem-section">
+            <div class="bottem-section-first">
+                <h2>Our Services </h2>
+                <button class="btn" id="serviced-btn" onclick="addService()">Add Services</button>
+            </div>
+            <article>
+                <div class="card">
+                    <img src="images/values-1.png" alt="values-1">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut odit assumenda quod mollitia
+                        dolores! Delectus id excepturi provident facere nulla!</p>
+                </div>
+                <div class="card">
+                    <img src="images/values-2.png" alt="values-2">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut odit assumenda quod mollitia
+                        dolores! Delectus id excepturi provident facere nulla!</p>
+                </div>
+                <div class="card">
+                    <img src="images/values-3.png" alt="values-3">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut odit assumenda quod mollitia
+                        dolores! Delectus id excepturi provident facere nulla!</p>
+                </div>
+            </article>
+        </sction>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
